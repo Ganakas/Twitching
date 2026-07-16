@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Twitching — Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --text: #e8eaef;
+        --muted: #9aa3b5;
+        --bg: #12151c;
+        --card: #1a1f2a;
+        --line: rgba(255, 255, 255, 0.08);
+        --accent: #9146ff;
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --text: #1a1d24;
+          --muted: #5c6578;
+          --bg: #f4f5f7;
+          --card: #fff;
+          --line: rgba(0, 0, 0, 0.08);
+        }
+      }
+      body {
+        margin: 0;
+        font: 16px/1.55 system-ui, Segoe UI, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+      }
+      main {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 4rem;
+      }
+      h1 {
+        font-size: 1.75rem;
+        margin: 0 0 0.35rem;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin-bottom: 1.75rem;
+      }
+      h2 {
+        font-size: 1.15rem;
+        margin: 1.75rem 0 0.6rem;
+      }
+      h3 {
+        font-size: 1rem;
+        margin: 1.1rem 0 0.4rem;
+      }
+      p,
+      li {
+        color: var(--text);
+      }
+      ul {
+        padding-left: 1.2rem;
+      }
+      a {
+        color: var(--accent);
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 1.25rem 1.35rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Privacy Policy — Twitching</h1>
+      <p class="meta">Last updated: 2026-07-17</p>
+
+      <p>
+        Twitching (“the Extension”) is a browser extension that enhances the
+        Twitch.tv video player.
+      </p>
+
+      <h2>What we collect</h2>
+      <p>
+        The Extension <strong>does not</strong> operate its own servers and
+        <strong>does not</strong> sell or share personal data.
+      </p>
+
+      <h3>Stored locally / in Chrome Sync</h3>
+      <ul>
+        <li>
+          Your preference settings (for example: enable seek bar, rewind
+          seconds, preview on/off).
+        </li>
+        <li>
+          These are stored using Chrome’s
+          <code>chrome.storage.sync</code> / local storage APIs and may sync
+          across your Chrome browsers if you are signed into Chrome.
+        </li>
+      </ul>
+
+      <h3>Network requests</h3>
+      <p>
+        While you use Twitch, the Extension may request data
+        <strong>from Twitch</strong> (the same ecosystem you already use):
+      </p>
+      <ul>
+        <li>
+          Twitch GraphQL (to resolve the current stream recording / VOD
+          access),
+        </li>
+        <li>
+          Twitch Usher / CDN hosts (to load HLS playlists and media segments
+          for the recording overlay and optional frame preview).
+        </li>
+      </ul>
+      <p>
+        Those requests are made from your browser to Twitch. We do not receive
+        a copy of them.
+      </p>
+
+      <h2>What we do not do</h2>
+      <ul>
+        <li>No advertising ID tracking</li>
+        <li>No analytics SDKs of our own</li>
+        <li>No account login into Twitching</li>
+        <li>No selling of data to third parties</li>
+      </ul>
+
+      <h2>Children</h2>
+      <p>
+        The Extension is not directed at children under 13. Use Twitch
+        according to Twitch’s own terms and age rules.
+      </p>
+
+      <h2>Changes</h2>
+      <p>
+        We may update this policy when the Extension changes. The “Last
+        updated” date will be revised.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions, open an issue on the
+        <a href="https://github.com/Ganakas/Twitching"
+          >project repository</a
+        >
+        or contact the publisher email listed on the Chrome Web Store listing.
+      </p>
+    </main>
+  </body>
+</html>

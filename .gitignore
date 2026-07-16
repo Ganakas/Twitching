@@ -1,0 +1,21 @@
+# This public GitHub repo currently hosts the privacy policy only.
+# Full extension source stays local until you decide to open-source it.
+# When you open-source: delete these "ignore all" rules and keep only the junk ignores below.
+
+/*
+!/.gitignore
+!/README.md
+!/privacy.html
+!/docs/
+!/docs/PRIVACY.md
+
+# Always ignore (even after open-sourcing)
+outerHTML_*.txt
+_tmp_*
+*.zip
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.code-workspace
