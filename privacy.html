@@ -72,11 +72,11 @@
   <body>
     <main class="card">
       <h1>Privacy Policy — Twitching</h1>
-      <p class="meta">Last updated: 2026-07-17</p>
+      <p class="meta">Last updated: 2026-07-27</p>
 
       <p>
         Twitching (“the Extension”) is a browser extension that enhances the
-        Twitch.tv video player.
+        Twitch.tv video player (Chrome / Chromium and Firefox).
       </p>
 
       <h2>What we collect</h2>
@@ -85,16 +85,17 @@
         <strong>does not</strong> sell or share personal data.
       </p>
 
-      <h3>Stored locally / in Chrome Sync</h3>
+      <h3>Stored locally / in browser sync</h3>
       <ul>
         <li>
           Your preference settings (for example: enable seek bar, rewind
           seconds, preview on/off).
         </li>
         <li>
-          These are stored using Chrome’s
-          <code>chrome.storage.sync</code> / local storage APIs and may sync
-          across your Chrome browsers if you are signed into Chrome.
+          These are stored using the browser
+          <code>storage.sync</code> / local storage APIs
+          (<code>chrome.storage</code> / <code>browser.storage</code>) and may
+          sync across your signed-in browser profiles if sync is enabled.
         </li>
       </ul>
 
@@ -116,6 +117,10 @@
       <p>
         Those requests are made from your browser to Twitch. We do not receive
         a copy of them.
+      </p>
+      <p>
+        On Firefox Add-ons we declare <strong>no data collection</strong>
+        (<code>data_collection_permissions: none</code>).
       </p>
 
       <h2>What we do not do</h2>
@@ -144,7 +149,8 @@
         <a href="https://github.com/Ganakas/Twitching"
           >project repository</a
         >
-        or contact the publisher email listed on the Chrome Web Store listing.
+        or contact the publisher email listed on the Chrome Web Store / Firefox
+        Add-ons listing.
       </p>
     </main>
   </body>

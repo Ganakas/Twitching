@@ -1,26 +1,28 @@
 # Privacy Policy — Twitching
 
-**Last updated:** 2026-07-17
+**Last updated:** 2026-07-27
 
-Twitching (“the Extension”) is a browser extension that enhances the Twitch.tv video player.
+Twitching (“the Extension”) is a browser extension that enhances the Twitch.tv video player (Chrome / Chromium and Firefox).
 
 ## What we collect
 
 The Extension **does not** operate its own servers and **does not** sell or share personal data.
 
-### Stored locally / in Chrome Sync
+### Stored locally / in browser sync
 
-- Your preference settings (for example: enable seek bar, rewind seconds, preview on/off).  
-- These are stored using Chrome’s `chrome.storage.sync` / local storage APIs and may sync across your Chrome browsers if you are signed into Chrome.
+- Your preference settings (for example: enable seek bar, rewind seconds, preview on/off).
+- These are stored using the browser `storage.sync` / local storage APIs (`chrome.storage` / `browser.storage`) and may sync across your signed-in browser profiles if sync is enabled.
 
 ### Network requests
 
-While you use Twitch, the Extension may request data **from Twitch** (same ecosystem you already use):
+While you use Twitch, the Extension may request data **from Twitch** (the same ecosystem you already use):
 
 - Twitch GraphQL (to resolve the current stream recording / VOD access),
 - Twitch Usher / CDN hosts (to load HLS playlists and media segments for the recording overlay and optional frame preview).
 
 Those requests are made from your browser to Twitch. We do not receive a copy of them.
+
+On Firefox Add-ons we declare **no data collection** (`data_collection_permissions: none`).
 
 ## What we do not do
 
@@ -41,6 +43,6 @@ We may update this policy when the Extension changes. The “Last updated” dat
 
 For privacy questions, open an issue on the
 [project repository](https://github.com/Ganakas/Twitching)
-or contact the publisher email listed on the Chrome Web Store listing.
+or contact the publisher email listed on the Chrome Web Store / Firefox Add-ons listing.
 
 **Public URL:** https://ganakas.github.io/Twitching/privacy.html

@@ -2,20 +2,24 @@
 
 Browser extension that improves the Twitch player (seek bar, on-page VOD rewind, click-to-pause, and more).
 
-## Privacy Policy
+**Version:** 0.4.0 · **License:** MIT
 
-For Chrome Web Store and users:
+## Install
+
+- **Chrome / Edge / Chromium:**  
+  [Chrome Web Store — Twitching](https://chromewebstore.google.com/detail/twitching/dgjocohogmiejchbpofpgkiggoandgal)
+- **Firefox:** submitted to [addons.mozilla.org](https://addons.mozilla.org/) — link will appear here after review.
+
+## Privacy Policy
 
 **https://ganakas.github.io/Twitching/privacy.html**
 
-(If GitHub Pages is not enabled yet, use the file in this repo: [`privacy.html`](./privacy.html) — enable Pages in repo Settings → Pages → Deploy from `main` / root.)
-
-Alternate raw markdown: [`docs/PRIVACY.md`](./docs/PRIVACY.md)
+Markdown copy: [`docs/PRIVACY.md`](./docs/PRIVACY.md)
 
 ## Source code
 
 The full extension source is **not published in this repository yet**.  
-This repo currently hosts the privacy policy (and related store docs) while the product is prepared for release.
+This repo currently hosts the privacy policy (and related store docs). Open-sourcing is planned.
 
 ---
 
